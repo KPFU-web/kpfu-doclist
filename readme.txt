@@ -1,7 +1,7 @@
 
 === Document Upload List ===
 
-Contributors:      WordPress Telex
+Contributors:      Sergey Mochalov
 Tags:              block, documents, upload, files, list
 Tested up to:      6.8
 Stable tag:        0.1.0

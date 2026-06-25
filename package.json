@@ -2,7 +2,7 @@
   "name": "document-upload-list",
   "version": "0.1.0",
   "description": "A WordPress block for uploading and displaying documents in a clean, organized list format.",
-  "author": "Sergey Mochalov",
+  "author": "Sergey Mochalov (https://sg43.ru)",
   "license": "GPL-2.0-or-later",
   "main": "build/index.js",
   "scripts": {
