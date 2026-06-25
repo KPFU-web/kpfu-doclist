@@ -1,0 +1,50 @@
+# Copyright (C) 2025 Sergey Mochalov
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Document Upload List 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-06-25T08:55:00+00:00\n"
+"PO-Revision-Date: 2025-06-25T08:55:00+00:00\n"
+"X-Generator: hand-crafted\n"
+
+#: src/block.json:7
+msgid "Document Upload List"
+msgstr ""
+
+#: src/block.json:10
+msgid "Upload and display documents in a clean, organized list format with download links."
+msgstr ""
+
+#: src/edit.js:64
+msgid "Document Settings"
+msgstr ""
+
+#: src/edit.js:66
+msgid "Show File Size"
+msgstr ""
+
+#: src/edit.js:69
+msgid "Display file sizes next to document names."
+msgstr ""
+
+#: src/edit.js:88
+msgid "Upload Documents"
+msgstr ""
+
+#: src/edit.js:97
+msgid "Click \"Upload Documents\" to add files to your list."
+msgstr ""
+
+#: src/edit.js:103
+msgid "Uploaded Documents"
+msgstr ""
+
+#: src/edit.js:122
+msgid "Remove"
+msgstr ""

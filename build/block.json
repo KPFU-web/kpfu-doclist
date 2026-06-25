@@ -64,7 +64,7 @@
       "full"
     ]
   },
-  "textdomain": "document-upload-list-block-wp",
+  "textdomain": "kpfu-doclist",
   "editorScript": "file:./index.js",
   "editorStyle": "file:./index.css",
   "style": "file:./style-index.css",

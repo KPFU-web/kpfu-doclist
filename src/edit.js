@@ -61,12 +61,12 @@ export default function Edit({ attributes, setAttributes }) {
 	return (
 		<>
 			<InspectorControls>
-				<PanelBody title={__('Document Settings', 'document-upload-list-block-wp')} initialOpen={true}>
+				<PanelBody title={__('Document Settings', 'kpfu-doclist')} initialOpen={true}>
 					<ToggleControl
-						label={__('Show File Size', 'document-upload-list-block-wp')}
+						label={__('Show File Size', 'kpfu-doclist')}
 						checked={showFileSize}
 						onChange={(value) => setAttributes({ showFileSize: value })}
-						help={__('Display file sizes next to document names.', 'document-upload-list-block-wp')}
+						help={__('Display file sizes next to document names.', 'kpfu-doclist')}
 					/>
 				</PanelBody>
 			</InspectorControls>
@@ -85,7 +85,7 @@ export default function Edit({ attributes, setAttributes }) {
 									variant="primary"
 									className="upload-button"
 								>
-									{__('Upload Documents', 'document-upload-list-block-wp')}
+									{__('Upload Documents', 'kpfu-doclist')}
 								</Button>
 							)}
 						/>
@@ -94,13 +94,13 @@ export default function Edit({ attributes, setAttributes }) {
 
 				{documents.length === 0 && (
 					<Notice status="info" isDismissible={false}>
-						{__('Click "Upload Documents" to add files to your list.', 'document-upload-list-block-wp')}
+						{__('Click "Upload Documents" to add files to your list.', 'kpfu-doclist')}
 					</Notice>
 				)}
 
 				{documents.length > 0 && (
 					<div className="document-list">
-						<h4>{__('Uploaded Documents', 'document-upload-list-block-wp')}</h4>
+						<h4>{__('Uploaded Documents', 'kpfu-doclist')}</h4>
 						<ul className="documents">
 							{documents.map((doc, index) => (
 								<li key={doc.id} className="document-item">
@@ -119,7 +119,7 @@ export default function Edit({ attributes, setAttributes }) {
 											onClick={() => removeDocument(index)}
 											className="remove-button"
 										>
-											{__('Remove', 'document-upload-list-block-wp')}
+											{__('Remove', 'kpfu-doclist')}
 										</Button>
 									</div>
 								</li>
