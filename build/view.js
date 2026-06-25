@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",function(){document.querySelectorAll(".wp-block-kpfu-doc-uploadlist .document-link").forEach(function(t){t.addEventListener("click",function(){this.getAttribute("download")})})});

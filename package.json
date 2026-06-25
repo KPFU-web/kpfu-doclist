@@ -1,0 +1,23 @@
+{
+  "name": "document-upload-list",
+  "version": "0.1.0",
+  "description": "A WordPress block for uploading and displaying documents in a clean, organized list format.",
+  "author": "Sergey Mochalov",
+  "license": "GPL-2.0-or-later",
+  "main": "build/index.js",
+  "scripts": {
+    "build": "wp-scripts build",
+    "format": "wp-scripts format",
+    "lint:css": "wp-scripts lint-style",
+    "lint:js": "wp-scripts lint-js",
+    "packages-update": "wp-scripts packages-update",
+    "plugin-zip": "wp-scripts plugin-zip",
+    "start": "wp-scripts start",
+    "dev": "npx @wp-playground/cli start --php=8.4"
+  },
+  "devDependencies": {
+    "@wordpress/icons": "^15.0.0",
+    "@wordpress/scripts": "^30.15.0",
+    "@wp-playground/cli": "^3.1.41"
+  }
+}

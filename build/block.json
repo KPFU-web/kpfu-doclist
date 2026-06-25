@@ -1,0 +1,72 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "kpfu/doc-uploadlist",
+  "version": "0.1.0",
+  "title": "Document Upload List",
+  "category": "media",
+  "icon": "media-document",
+  "description": "Upload and display documents in a clean, organized list format with download links.",
+  "example": {
+    "attributes": {
+      "documents": [
+        {
+          "id": 1,
+          "title": "Sample Document.pdf",
+          "url": "#",
+          "filename": "sample-document.pdf",
+          "filesize": "245 KB"
+        },
+        {
+          "id": 2,
+          "title": "User Guide.docx",
+          "url": "#",
+          "filename": "user-guide.docx",
+          "filesize": "1.2 MB"
+        }
+      ]
+    }
+  },
+  "attributes": {
+    "documents": {
+      "type": "array",
+      "default": [],
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "number"
+          },
+          "title": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "filename": {
+            "type": "string"
+          },
+          "filesize": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "showFileSize": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ]
+  },
+  "textdomain": "document-upload-list-block-wp",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "viewScript": "file:./view.js"
+}

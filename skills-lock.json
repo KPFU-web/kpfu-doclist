@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "skills": {
+    "wp-block-development": {
+      "source": "automattic/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/wp-block-development/SKILL.md",
+      "computedHash": "d1b22f301f691a09a72659bf9936d082f2a752b2a5b4f5b57490c0de950c8e3f"
+    },
+    "wp-playground": {
+      "source": "automattic/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/wp-playground/SKILL.md",
+      "computedHash": "55276eeceba1b58a207d661f87de239359dbeb906db58e7b6486f98d6cbb1d0d"
+    },
+    "wp-project-triage": {
+      "source": "automattic/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/wp-project-triage/SKILL.md",
+      "computedHash": "e3fcd7720c055ac6c724219575bbb3b3dc44b0c9f608b21121ca2ac266b95c1d"
+    }
+  }
+}

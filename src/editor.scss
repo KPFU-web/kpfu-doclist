@@ -1,0 +1,76 @@
+
+/**
+ * The following styles get applied inside the editor only.
+ *
+ * Replace them with your own styles or remove the file completely.
+ */
+
+	.wp-block-kpfu-doc-uploadlist {
+	border: 1px dashed #ccc;
+	border-radius: 4px;
+	padding: 1em;
+
+	.document-upload-controls {
+		margin-bottom: 1em;
+		text-align: center;
+
+		.upload-button {
+			gap: 0.5em;
+		}
+	}
+
+	.document-list {
+		h4 {
+			margin: 0 0 1em 0;
+			font-size: 1.1em;
+			color: #1e1e1e;
+		}
+
+		.document-item {
+			display: flex;
+			justify-content: space-between;
+			align-items: flex-start;
+			gap: 1em;
+
+			.document-actions {
+				flex-shrink: 0;
+
+				.remove-button {
+					font-size: 0.875em;
+					padding: 0.25em 0.5em;
+				}
+			}
+
+			.document-info {
+				flex: 1;
+				min-width: 0;
+			}
+
+			.document-title {
+				word-break: break-word;
+			}
+
+			.document-filename {
+				word-break: break-all;
+			}
+		}
+	}
+
+	.components-notice {
+		margin: 0;
+	}
+}
+
+// Editor specific responsive adjustments
+@media (max-width: 768px) {
+.wp-block-kpfu-doc-uploadlist {
+		.document-item {
+			flex-direction: column;
+			gap: 0.5em;
+
+			.document-actions {
+				align-self: flex-start;
+			}
+		}
+	}
+}
