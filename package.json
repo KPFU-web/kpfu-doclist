@@ -1,25 +1,30 @@
 {
   "name": "document-upload-list",
-  "version": "0.1.0",
+  "version": "0.3.0",
   "description": "A WordPress block for uploading and displaying documents in a clean, organized list format.",
   "author": "Sergey Mochalov (https://sg43.ru)",
   "license": "GPL-2.0-or-later",
   "main": "build/index.js",
   "scripts": {
-    "build": "wp-scripts build",
+    "build": "wp-scripts build --blocks-manifest",
     "format": "wp-scripts format",
     "lint:css": "wp-scripts lint-style",
     "lint:js": "wp-scripts lint-js",
     "packages-update": "wp-scripts packages-update",
     "plugin-zip": "wp-scripts plugin-zip",
-    "start": "wp-scripts start",
-    "dev": "npx @wp-playground/cli start --php=8.4",
-    "make-pot": "npx wp-cli i18n make-pot . languages/kpfu-doclist.pot --slug=kpfu-doclist --ignore-domain --allow-root || echo 'Install WP-CLI for auto-generation, or update languages/kpfu-doclist.pot manually.'"
+    "start": "wp-scripts start --blocks-manifest",
+    "dev": "wp-playground-cli start --php=8.4",
+    "make-pot": "npx wp-cli i18n make-pot . languages/kpfu-doclist.pot --slug=kpfu-doclist --ignore-domain --allow-root && node scripts/clean-pot.cjs || echo 'Install WP-CLI for auto-generation, or update languages/kpfu-doclist.pot manually.'",
+    "make-i18n-json": "node scripts/build-script-translations.cjs"
   },
   "devDependencies": {
-    "@wordpress/i18n": "^6.22.0",
-    "@wordpress/icons": "^15.0.0",
-    "@wordpress/scripts": "^30.15.0",
-    "@wp-playground/cli": "^3.1.41"
+    "@wordpress/block-editor": "^14.14.6",
+    "@wordpress/blocks": "^14.8.2",
+    "@wordpress/components": "^29.5.4",
+    "@wordpress/element": "^6.19.1",
+    "@wordpress/i18n": "^5.19.1",
+    "@wordpress/icons": "^10.19.1",
+    "@wordpress/scripts": "^37.2.0",
+    "@wp-playground/cli": "^3.1.67"
   }
 }

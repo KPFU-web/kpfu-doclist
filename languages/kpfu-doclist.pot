@@ -1,50 +1,93 @@
-# Copyright (C) 2025 Sergey Mochalov
+# Copyright (C) 2026 Sergey Mochalov
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Document Upload List 0.1.0\n"
-"Report-Msgid-Bugs-To: \n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: \n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2025-06-25T08:55:00+00:00\n"
-"PO-Revision-Date: 2025-06-25T08:55:00+00:00\n"
-"X-Generator: hand-crafted\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-01T23:40:17+03:00\n"
+"Project-Id-Version: Document Upload List 0.3.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/tx-docupload\n"
+"X-Domain: kpfu-doclist\n"
+"X-Generator: WP-CLI 3.0.0\n"
 
-#: src/block.json:7
+#. Plugin Name of the plugin
+#: document-upload-list.php:3
 msgid "Document Upload List"
 msgstr ""
 
-#: src/block.json:10
-msgid "Upload and display documents in a clean, organized list format with download links."
+#. Description of the plugin
+#: document-upload-list.php:4
+msgid "A WordPress block for uploading and displaying documents in a clean, organized list format."
 msgstr ""
 
-#: src/edit.js:64
+#. Author of the plugin
+#: document-upload-list.php:8
+msgid "Sergey Mochalov"
+msgstr ""
+
+#. Author URI of the plugin
+#: document-upload-list.php:9
+msgid "https://sg43.ru"
+msgstr ""
+
+#: src/edit.js:81
 msgid "Document Settings"
 msgstr ""
 
-#: src/edit.js:66
+#: src/edit.js:85
 msgid "Show File Size"
 msgstr ""
 
-#: src/edit.js:69
+#: src/edit.js:90
 msgid "Display file sizes next to document names."
 msgstr ""
 
-#: src/edit.js:88
+#: src/edit.js:112
 msgid "Upload Documents"
 msgstr ""
 
-#: src/edit.js:97
+#: src/edit.js:121
 msgid "Click \"Upload Documents\" to add files to your list."
 msgstr ""
 
-#: src/edit.js:103
+#: src/edit.js:130
 msgid "Uploaded Documents"
 msgstr ""
 
-#: src/edit.js:122
+#: src/edit.js:152
 msgid "Remove"
+msgstr ""
+
+#: src/block.json
+msgctxt "block title"
+msgid "Document Upload List"
+msgstr ""
+
+#: src/block.json
+msgctxt "block description"
+msgid "Upload and display documents in a clean, organized list format with download links."
+msgstr ""
+
+#: src/block.json
+msgctxt "block keyword"
+msgid "documents"
+msgstr ""
+
+#: src/block.json
+msgctxt "block keyword"
+msgid "upload"
+msgstr ""
+
+#: src/block.json
+msgctxt "block keyword"
+msgid "download"
+msgstr ""
+
+#: src/block.json
+msgctxt "block keyword"
+msgid "files"
 msgstr ""

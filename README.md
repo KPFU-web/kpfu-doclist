@@ -17,26 +17,49 @@ WordPress-блок для загрузки и отображения докум�
 
 ## Сборка
 
+Управлять зависимостями и собирать блок нужно через pnpm:
+
 ```bash
-npm install
-npm run build
+pnpm install
+pnpm run build
 ```
 
 ## Перевод
 
-Файлы переводов находятся в `languages/`:
+Файлы переводов находятся в `languages/`. Готовые переводы: русский (ru_RU) и английский (en_US):
 
 ```bash
 # регенерация .pot (требуется WP-CLI)
-npm run make-pot
+pnpm run make-pot
 
-# или вручную: отредактировать languages/kpfu-doclist.pot
-# затем создать .po/.mo для нужного языка
+# компиляция .mo из .po (требуется WP-CLI)
+wp i18n make-mo languages/kpfu-doclist-ru_RU.po
+
+# генерация JED-JSON каталога для JS редактора
+pnpm run make-i18n-json
 ```
+
+Два уровня перевода:
+
+- `.mo` файлы покрывают PHP-сторону: название, описание и ключевые слова блока (переводятся ядром из `block.json` по textdomain) и строки плагина в админке.
+- JED-JSON каталог (`kpfu-doclist-<locale>-kpfu-doc-uploadlist-editor-script.json`) покрывает строки JS-интерфейса редактора. Ядро ищет каталог по имени обработчика скрипта и не конвертирует `.mo`, поэтому JSON генерируется из `.po` и коммитится в `languages/`.
+
+Чтобы добавить язык: скопировать `kpfu-doclist.pot` в `languages/kpfu-doclist-<locale>.po`, заполнить `msgstr`, скомпилировать `.mo` и выполнить `pnpm run make-i18n-json`.
+
+Плагин загружает textdomain на `plugins_loaded`, поэтому переводы применяются автоматически в соответствии с языком сайта.
+
+## Требования
+
+- WordPress 6.8+ (регистрация блока через `wp_register_block_types_from_metadata_collection`)
+- PHP 7.2.24+
+- Протестировано до WordPress 7.1
 
 ## Разработка
 
 ```bash
-npm start         # вотчер с автопересборкой
-npm run build     # финальная сборка
+pnpm start         # вотчер с автопересборкой
+pnpm run build     # финальная сборка
+pnpm run lint:js   # проверка JS
+pnpm run lint:css  # проверка стилей
+pnpm run dev       # локальный WordPress через WP Playground
 ```

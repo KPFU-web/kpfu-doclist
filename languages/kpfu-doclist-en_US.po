@@ -1,0 +1,95 @@
+# Copyright (C) 2026 Sergey Mochalov
+# This file is distributed under the GPLv2 or later.
+# English (source language) identity translation for the Document Upload List plugin.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en_US\n"
+"Language-Team: English\n"
+"Last-Translator: Sergey Mochalov <admin@sg43.ru>\n"
+"MIME-Version: 1.0\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"PO-Revision-Date: 2026-12-01 23:41+0300\n"
+"Project-Id-Version: Document Upload List 0.3.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/tx-docupload\n"
+"X-Domain: kpfu-doclist\n"
+"X-Generator: WP-CLI 3.0.0\n"
+
+#. Plugin Name of the plugin
+#: document-upload-list.php:3
+msgid "Document Upload List"
+msgstr "Document Upload List"
+
+#. Description of the plugin
+#: document-upload-list.php:4
+msgid "A WordPress block for uploading and displaying documents in a clean, organized list format."
+msgstr "A WordPress block for uploading and displaying documents in a clean, organized list format."
+
+#. Author of the plugin
+#: document-upload-list.php:8
+msgid "Sergey Mochalov"
+msgstr "Sergey Mochalov"
+
+#. Author URI of the plugin
+#: document-upload-list.php:9
+msgid "https://sg43.ru"
+msgstr "https://sg43.ru"
+
+#: src/edit.js:81
+msgid "Document Settings"
+msgstr "Document Settings"
+
+#: src/edit.js:85
+msgid "Show File Size"
+msgstr "Show File Size"
+
+#: src/edit.js:90
+msgid "Display file sizes next to document names."
+msgstr "Display file sizes next to document names."
+
+#: src/edit.js:112
+msgid "Upload Documents"
+msgstr "Upload Documents"
+
+#: src/edit.js:121
+msgid "Click \"Upload Documents\" to add files to your list."
+msgstr "Click \"Upload Documents\" to add files to your list."
+
+#: src/edit.js:130
+msgid "Uploaded Documents"
+msgstr "Uploaded Documents"
+
+#: src/edit.js:152
+msgid "Remove"
+msgstr "Remove"
+
+#: src/block.json
+msgctxt "block title"
+msgid "Document Upload List"
+msgstr "Document Upload List"
+
+#: src/block.json
+msgctxt "block description"
+msgid "Upload and display documents in a clean, organized list format with download links."
+msgstr "Upload and display documents in a clean, organized list format with download links."
+
+#: src/block.json
+msgctxt "block keyword"
+msgid "documents"
+msgstr "documents"
+
+#: src/block.json
+msgctxt "block keyword"
+msgid "upload"
+msgstr "upload"
+
+#: src/block.json
+msgctxt "block keyword"
+msgid "download"
+msgstr "download"
+
+#: src/block.json
+msgctxt "block keyword"
+msgid "files"
+msgstr "files"

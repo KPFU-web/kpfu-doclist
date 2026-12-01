@@ -3,8 +3,8 @@
 
 Contributors:      Sergey Mochalov
 Tags:              block, documents, upload, files, list
-Tested up to:      6.8
-Stable tag:        0.1.0
+Tested up to:      7.1
+Stable tag:        0.3.0
 License:           GPLv2 or later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -56,6 +56,18 @@ Yes, the block displays download links for each document, allowing visitors to e
 3. Upload interface for adding new documents
 
 == Changelog ==
+
+= 0.3.0 =
+* Added Russian (ru_RU) and English (en_US) translations
+* Loads the plugin text domain so block title, description and keywords are translated in the block editor
+* Regenerated the .pot template with WP-CLI `i18n make-pot`
+
+= 0.2.0 =
+* Modernized block registration (blocks manifest, WordPress 6.8+ efficient registration APIs)
+* Updated build tooling to @wordpress/scripts 37
+* Removed unused front-end view script
+* Requires WordPress 6.8+ and PHP 7.2.24+
+* Tested up to WordPress 7.1
 
 = 0.1.0 =
 * Initial release
